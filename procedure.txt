@@ -1,0 +1,17 @@
+These rules need to be saved in local.rules
+
+To run these rules first give the command  
+sudo snort -i eth0 -c /etc/snort/snort.lua -A alert_fast 
+
+Meanwhile open a different terminal using
+Ctrl+Shift+t 
+And ping 8.8.8.8 for ICMP Packets 
+
+ICMP packets will be detected in the previous terminal (one in which snort is running currently).
+
+Stop snort by Ctrl+C and restart with the previously mentioned command.
+
+In a different terminal, nslookup google.com for DNS Query Detection.
+DNS query will be detected in the previous terminal (one in which snort is running). 
+
+  
